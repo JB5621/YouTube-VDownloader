@@ -1,108 +1,108 @@
-# YouTube Video Downloader
+# YouTube Video Downloader (Türkmen Tili)
 
-A powerful YouTube video downloader with quality selection built using `yt-dlp`.
+`yt-dlp` ulanylyan güýçli YouTube wideo ýüklemegi, hil saýlamagynyň mümkinçiligi bilen.
 
-## Features
+## Aýratmentleri
 
-✨ **Video Download**
-- Download videos in multiple qualities (Best, 1080p, 720p, 480p, 360p)
-- Download audio only as MP3 with custom bitrates (320kbps, 256kbps, 192kbps, 128kbps)
-- Batch download multiple videos from a file
-- Real-time download progress display
+✨ **Wideo Ýükleme**
+- Wiçel hil-satynyňda wideolary ýükläň (Best, 1080p, 720p, 480p, 360p)
+- Audio-ny MP3 hökmünde gözele bitrate bilen ýükläň (320kbps, 256kbps, 192kbps, 128kbps)
+- Faýldan köp wideolary toplumy ýükläň
+- Hakyky wagt ýükleme progress görkezmesi
 
-## Installation
+## Gurnamak
 
-### Prerequisites
+### Talap edilýän zatlary
 - Python 3.7+
 - Git
 
-### Setup
+### Sazlamak
 
-1. Clone the repository:
+1. Repozitoriany klonlaň:
 ```bash
 git clone https://github.com/yourusername/youtube-downloader.git
 cd youtube-downloader
 ```
 
-2. Create a virtual environment:
+2. Wirtulalynyň gurnagy döre:
 ```bash
 python -m venv venv
 .\venv\Scripts\activate
 ```
 
-3. Install dependencies:
+3. Alyşdyrylýan zatlary gurnaň:
 ```bash
 pip install yt-dlp ffmpeg-python
 ```
 
-## Usage
+## Ulanylşy
 
-Run the application:
+Programany ýürtüň:
 ```bash
 python ytdlp.py
 ```
 
-### Menu Options
+### Menu Saýlawlary
 
-1. **Download video** - Download a single YouTube video
-2. **Download audio only (MP3)** - Extract audio as MP3
-3. **Batch download from file** - Download multiple videos from a file
-4. **Set video quality** - Choose video resolution
-5. **Set audio quality** - Choose audio bitrate
-6. **View current settings** - Check active quality settings
-7. **Exit** - Close the application
+1. **Wideo ýükleme** - Bir YouTube wideosyny ýükläň
+2. **Audio-ny diňe MP3 hökmünde ýükläň** - Audioy MP3 hökmünde ýüze alyň
+3. **Faýldan toplumy ýükläň** - Faýldan köp wideolary ýükläň
+4. **Wideo hili sazlaň** - Wideo rezolýusiýasyny saýlaň
+5. **Audio hili sazlaň** - Audio bitrate-ini saýlaň
+6. **Häzirki sazlamaky gözläň** - Işjeň hil sazlamalaryny barlaň
+7. **Çyk** - Programany ýapaň
 
-### Example
+### Mysaly
 
 ```
-Select option (1-7): 1
-Enter YouTube URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Saýlawyny seçiň (1-7): 1
+YouTube URL-ini giriziň: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 ```
 
-Videos will be saved in the `downloads` folder.
+Wideolar `downloads` papkasyna ýüklenir.
 
-## Quality Options
+## Hil Saýlawlary
 
-### Video Qualities
-- **Best (4K+)** - Highest available quality
-- **1080p** - Full HD
+### Wideo Hilleri
+- **Best (4K+)** - Iň ýokary çykkyn hili
+- **1080p** - Doly HD
 - **720p** - HD
-- **480p** - Standard definition
-- **360p** - Low bandwidth
+- **480p** - Standart kesilişi
+- **360p** - Käbillik kemçiligiň üçin
 
-### Audio Qualities (MP3)
-- **Best (320kbps)** - Maximum quality
-- **High (256kbps)** - High quality
-- **Medium (192kbps)** - Standard quality (default)
-- **Low (128kbps)** - Low bandwidth
+### Audio Hilli (MP3)
+- **Best (320kbps)** - Iň ýokary hili
+- **High (256kbps)** - Ýokary hili
+- **Medium (192kbps)** - Standart hili (bellilenen)
+- **Low (128kbps)** - Käbillik kemçiligiň üçin
 
-## File Structure
+## Faýl Gurluşy
 
 ```
 youtube-downloader/
-├── ytdlp.py          # Main application
-├── README.md         # This file
-├── venv/             # Virtual environment
-└── downloads/        # Downloaded files (auto-created)
+├── ytdlp.py          # Esasy programma
+├── README.md         # Bu faýl
+├── venv/             # Wirtulalynyň gurnagy
+└── downloads/        # Ýüklenen faýllar (awtomatiki döredilen)
 ```
 
-## Requirements
+## Talap edilýän zatlary
 
-- `yt-dlp` - YouTube downloader
-- `ffmpeg-python` - FFmpeg wrapper for audio conversion
-- `future` - Python 2/3 compatibility library
+- `yt-dlp` - YouTube ýüklemegiň programasy
+- `ffmpeg-python` - Audio konwersiýasy üçin FFmpeg wrapper
+- `future` - Python 2/3 birleşdiriş kitaplary
 
-## Notes
+## Bellikler
 
-- Make sure you have internet connection for downloading
-- Large files may take time depending on your connection speed
-- Downloaded files are saved in the `downloads` folder
-- Respect YouTube's Terms of Service when downloading content
+- Ýüklemek üçin internet baglanyşygynyň bardygyny göz öňünde tutuň
+- Köp faýllar siziň baglanyşygynyzyň tizligine bagly bolup wagt talap edip bilär
+- Ýüklenen faýllar `downloads` papkasyna ýüklenir
+- YouTube-nyň Hyzmat Şertlerini abraýlaň
 
-## License
+## Litsenziya
 
-MIT License
+MIT Litsenziyasy
 
-## Author
+## Autor
 
-Created with ❤️ using yt-dlp
+yt-dlp ulanylyan ❤️ bilen döredildi
